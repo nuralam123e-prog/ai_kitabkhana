@@ -1,0 +1,1 @@
+pip install streamlit PyPDF2 langchain langchain-community langchain-text-splitters langchain-google-genai faiss-cpu
